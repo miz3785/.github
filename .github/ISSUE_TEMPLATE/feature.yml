@@ -1,0 +1,25 @@
+name: 機能追加
+description: 新しい機能や改善のissue
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景
+      description: なぜやるのか
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: やること
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: 何ができたら終わりか
+    validations:
+      required: true
